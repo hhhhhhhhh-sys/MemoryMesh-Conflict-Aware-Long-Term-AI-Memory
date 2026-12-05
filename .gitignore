@@ -1,0 +1,10 @@
+.env
+**/.env
+**/__pycache__/
+**/*.py[cod]
+**/node_modules/
+**/dist/
+**/.pytest_cache/
+.venv/
+venv/
+*.docx
